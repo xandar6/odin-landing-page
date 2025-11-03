@@ -1,0 +1,36 @@
+.features {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.features h2 {
+  font-size: 24px;
+  color: #1F2937; /* dark grayish tone */
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.feature-boxes {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap; /* makes it responsive */
+}
+
+.box {
+  max-width: 160px;
+}
+
+.box-img {
+  width: 160px;
+  height: 160px;
+  border: 3px solid #3B82F6; /* bright blue border */
+  border-radius: 15px;        /* rounded corners */
+  margin-bottom: 10px;
+}
+
+.box p {
+  font-size: 14px;
+  color: #374151; /* softer gray */
+}

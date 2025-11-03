@@ -1,0 +1,282 @@
+/* 1. Use a more-intuitive box-sizing model */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+* {
+    margin: 0;
+}
+
+body {
+    /* 4. Add accessible line-height */
+    line-height: 1.5;
+    /* 5. Improve text rendering */
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+    text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-wrap: balance;
+}
+
+/*
+  10. Create a root stacking context
+*/
+#root,
+#__next {
+    isolation: isolate;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+
+h1 {
+    color: blueviolet;
+}
+
+header {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    /* centers horizontally */
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.links {
+    display: flex;
+    gap: 15px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.hero {
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+
+.hero .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+
+}
+
+.heroContent {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1;
+}
+
+.logo {
+    font-size: 24px;
+}
+
+.heroImage {
+    background-color: rgba(229, 231, 235, 0.5);
+    min-width: 500px;
+    min-height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.features {
+
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.features h2 {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.feature-boxes {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.box {
+  max-width: 160px;
+}
+
+.box-img {
+  width: 160px;
+  height: 160px;
+  border: 3px solid #3B82F6; /* bright blue border */
+  border-radius: 15px;        /* rounded corners */
+  margin-bottom: 10px;
+}
+
+.box p {
+  font-size: 14px;
+  color: #374151; /* softer gray */
+}
+
+.quote{
+    background-color: #E5E7EB;
+    padding-block: 96px;
+
+    display: flex;
+    justify-content: center;
+}
+
+.quoteText{
+    font-size: 36px;
+    font-weight: 300;
+    color: #1F2937;
+    font-style: italic;
+    line-height: 1.2;
+}
+
+.quote .container {
+    max-width: 800px;
+}
+
+.quoteAuthor{
+    text-align: right;
+    padding-right: 40px;
+    font-weight: bold;
+}
+
+.callToAction{
+    display: flex;
+    justify-content: center;
+
+    padding-block: 96px;
+}
+
+.card{
+    background-color: #3882F6;
+    border-radius: 5px;
+    /* padding-inline: 96px; */
+    padding-block: 30px;
+
+    display: flex;
+
+    justify-content: space-around;
+}
+
+.cardTitle{
+    color: #F9FaF8;
+    font-size: 24px;
+}
+
+.cardSubText{
+    color: rgba(249, 250, 248, 0.8);
+    font-size: 16px;
+}
+
+.cardButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer{
+    background-color: #1F2937;
+    padding-block: 36px;
+    color: #F9FaF8;
+    text-align: center;
+}
+
+
+
+/* util classes */
+.primaryWhite {
+    color: #F9FaF8;
+}
+
+.secondaryWhite {
+    color: rgba(229, 231, 235, 0.8);
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+
+}
+
+.btnPrimary {
+    background-color: #3882F6;
+    padding-inline: 30px;
+    padding-block: 5px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btnSecondary{
+    color: white;
+    background-color: transparent;
+    padding-inline: 30px;
+    padding-block: 5px;
+    border: 2px solid white;
+    border-radius: 10px;
+    cursor: pointer;
+}
